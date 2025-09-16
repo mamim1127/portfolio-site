@@ -3,7 +3,7 @@
 このリポジトリは私のポートフォリオサイトの **コードのみ** をまとめたものです。  
 WordPressで公開済みのサイトは以下からご覧いただけます：
 
-- 公開サイト: https://mamim1127.com
+- 公開サイト: https://mami-portfolio.com/
 
 ## 使用技術
 - HTML5 / CSS3 / JavaScript
