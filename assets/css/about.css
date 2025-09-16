@@ -1,0 +1,418 @@
+@charset "UTF-8";
+/* CSS Document */
+/* 共通 */
+.main {
+    margin-top: 100px;
+}
+.about-inner {
+    width: calc(100% - 240px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.about-heading {
+    margin: 0 auto 70px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.about-heading__title {
+    font-family: 'Outfit', serif;
+    font-size: 4.8rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.05em;
+}
+.about-heading__subtitle {
+    font-size: 1.6rem;
+}
+.heading--center {
+    justify-content: center;
+}
+.title--another,
+.subtitle--another {
+    color: #FFF;
+}
+@media (max-width: 959px) {
+    .about-inner {
+        width: calc(100% - 60px);
+    }
+}
+@media (max-width: 767px) {
+    .about-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 50px;
+    }
+    .about-heading__title {
+        font-size: 3.6rem;
+    }
+    .about-heading__subtitle {
+        font-size: 1.4rem;
+    }
+}
+/* 自己紹介エリア */
+.about {
+    padding: 24px 0 120px;
+}
+.section-about__body {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    max-width: 942px;
+    margin: 0 auto;
+}
+.section-about__image {
+    order: 1;
+}
+.section-about__image img {
+    border-radius: 16px;
+}
+.section-about__body-inner {
+    order: 2;
+}
+.section-about__title {
+    font-family: 'Outfit', serif;
+    font-size: 4.8rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.05em;
+}
+.section-about__subtitle {
+    margin-bottom: 32px;
+    font-size: 2.4rem;
+}
+.section-about__text {
+    font-size: 1.6rem;
+}
+@media (max-width: 959px) {
+    .section-about__body {
+        gap: 50px;
+    }
+}
+@media (max-width: 767px) {
+    .about {
+        padding: 50px 0 80px;
+    }
+    .section-about__body {
+        flex-direction: column;
+        gap: 32px;
+        width: 100%;
+    }
+    .section-about__image img {
+        width: 100%;
+    }
+    .section-about__title {
+        font-size: 4rem;
+    }
+    .section-about__subtitle {
+        font-size: 2rem;
+        margin-bottom: 16px;
+    }
+}
+/* biographyエリア */
+.biography {
+    padding: 120px 0;
+    background-color: #1958BC;
+    overflow: hidden;
+}
+.biography-inner {
+    padding:  0 120px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* swiper用CSS */
+.swiper-explanation {
+    position: relative;
+}
+.swiper-explanation .swiper {
+    overflow: visible;
+}
+.swiper-explanation .swiper-slide {
+    width: 400px;
+    height: auto;
+    display: flex;
+}
+.swiper-explanation .swiper-slider__inner {
+    padding: 60px 35px 55px;
+    border-radius: 10px;
+    background: #FFF;
+    font-size: 1.6rem;
+}
+.swiper-explanation__heading { 
+    padding-bottom: 32px;
+}
+.biography-title {
+    font-size: 2rem;
+    font-weight: bold;
+}
+.biography-subtitle {
+    font-size: 1.4rem;
+    color: #1958BC;
+    margin-bottom: 8px;
+}
+.swiper-explanation__text {
+    border-top: solid 1px #D0D0D0;
+    padding-top: 32px;
+}
+.swiper-explanation__controls {
+    position: relative;
+    margin-top: 80px;
+    width: 100%;
+    height: 74px;
+}
+.swiper-explanation .swiper-explanation__controls .swiper-pagination-progressbar {
+    background: #FFF;
+    width: 50%;
+    height: 3px;
+    position: absolute;
+    left: 0;
+    top: calc(50% - 2px);
+}
+.swiper-explanation__controls .swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
+    background: #192125;
+}
+.swiper-explanation__controls .swiper-explanation__button {
+    background: #FFF;
+    width: 74px;
+    height: 74px;
+    position: absolute;
+    top: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    place-content: center;
+}
+.swiper-explanation__controls .swiper-button-prev {
+    margin-top: 0;
+    right: 105px;
+    left: auto;
+}
+.swiper-explanation__controls .swiper-button-next {
+    margin-top: 0;
+    right: 0;
+    left: auto;
+}
+.swiper-explanation__controls .swiper-button-prev::after,
+.swiper-explanation__controls .swiper-button-next::after {
+    width: 12px;
+    height: 12px;
+    content: "";
+    border: solid #192125;
+    border-width: 3px 3px 0 0;
+}
+.swiper-explanation__controls .swiper-button-prev::after {
+    margin-left: 4px;
+    transform: rotate(-135deg);
+}
+.swiper-explanation__controls .swiper-button-next::after {
+    margin-right: 4px;
+    transform: rotate(45deg);
+}
+@media (max-width: 959px) {
+    .biography-inner {
+        padding: 0 30px;
+    }
+}
+@media (max-width: 767px) {
+    .biography {
+        padding: 80px 0;
+    }
+    .swiper-slider__inner {
+        padding: 45px 30px 40px;
+    }
+    .swiper-explanation__heading { 
+        padding-bottom: 24px;
+    }
+    .swiper-explanation__text {
+        padding-top: 24px;
+    }
+    .swiper-explanation__controls--sp {
+        margin-top: 32px;
+        text-align: center;
+    }
+    .swiper-explanation .swiper-explanation__controls--sp .swiper-pagination-bullets .swiper-pagination-bullet {
+        background: #FFF;
+        width: 12px;
+        height: 12px;
+        margin:  0 12px;
+        opacity: 1;
+        position: relative;
+    }
+    .swiper-explanation .swiper-explanation__controls--sp .swiper-pagination-bullets .swiper-pagination-bullet-active {
+        background: #192125;
+    }
+}
+/* skillエリア */
+.skill {
+    padding: 120px 0;
+}
+.skill-box {
+    max-width: 942px;
+    margin: 0 auto;
+    display: flex;
+    gap: 100px;
+    font-size: 1.6rem;
+}
+.skill-box__content {
+    width: calc((100% - 100px) / 2);
+}
+.skill-title {
+    margin-top: 24px;
+    font-family: 'Outfit', serif;
+    font-size: 2.4rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    text-align: center;
+}
+.skill-text {
+    margin-top: 16px;
+}
+.skill-tool {
+    margin-top: 8px;
+    font-size: 1.4rem;
+}
+.skill-image__item {
+    width: 100%;
+}
+@media (max-width: 959px) {
+    .skill-box {
+        gap: 72px;
+    }
+    .skill-box__content {
+        width: calc((100% - 72px) / 2);
+    }
+}
+@media (max-width: 767px) {
+    .skill {
+        padding: 80px 0;
+    }
+    .skill-box {
+        flex-direction: column;
+        gap: 32px;
+    }
+    .skill-box__content {
+        width: 100%;
+    }
+    .skill-title {
+        margin-top: 16px;
+    }
+    .skill-text {
+        margin-top: 8px;
+    }
+}
+/* strengthエリア */
+.strength {
+    background: #E2F5FF;
+    width: calc(100% - 240px);
+    max-width: 1200px;
+    border-radius: 50px;
+    margin: 0 auto;
+}
+.strength__inner {
+    padding: 120px 100px;
+}
+.strength-box__inner {
+    border-bottom:  solid 1px #1958BC;
+    padding: 40px 0;
+}
+.strength-box__inner:first-child {
+    padding-top: 0;
+}
+.strength-box__title {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.strength-box__title-text {
+    font-size: 3.2rem;
+    font-weight: bold;
+}
+.strength-box__number {
+    font-family: 'Outfit', serif;
+    font-size: 3.8rem;
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    color: #1958BC;
+}
+.strength-box__text {
+    margin-top: 16px;
+    font-size: 1.6rem;
+}
+@media (max-width: 959px) {
+    .strength {
+        width: calc(100% - 60px);
+    }
+    .strength__inner {
+        padding: 120px 72px;
+    }
+}
+@media (max-width: 767px) {
+    .strength {
+        border-radius: 32px;
+    }
+    .strength__inner {
+        padding: 80px 24px;
+    }
+    .heading--center {
+        align-items: center;
+    }
+    .strength-box__inner {
+        padding: 24px 0;
+    }
+    .strength-box__title {
+        gap: 8px;
+    }
+    .strength-box__title-text {
+        font-size: 2.4rem;
+    }
+    .strength-box__number {
+        font-size: 2.8rem;
+    }
+}
+/* insertエリア */
+.insert {
+    padding: 120px 0;
+}
+.insert-box {
+    display: flex;
+    gap: 75px;
+}
+.insert-box__content {
+    width: calc((100% - 150px) / 3);
+}
+.insert-title {
+    font-size: 2.4rem;
+    font-weight: bold;
+    text-align: center;
+}
+.insert-text {
+    margin-top: 16px;
+    font-size: 1.6rem;
+}
+.insert-image__item {
+    margin-top: 16px;
+    width: 100%;
+    border-radius: 32px;
+}
+@media (max-width: 959px) {
+    .insert-box {
+        gap: 24px;
+    }
+    .insert-box__content {
+        width: calc((100% - 48px) / 3);
+    }
+}
+@media (max-width: 767px) {
+    .insert {
+        padding: 80px 0;
+    }
+    .insert-box {
+        flex-direction: column;
+        gap: 32px;
+    }
+    .insert-box__content {
+        width: 100%;
+    }
+}
